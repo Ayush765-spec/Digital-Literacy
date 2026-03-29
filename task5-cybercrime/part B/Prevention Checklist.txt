@@ -1,0 +1,18 @@
+Stay Safe Online: A Prevention Checklist for College Students
+Secure Your Accounts: Enable Two-Factor Authentication (2FA) on your University email, LinkedIn, and social media accounts. This adds a second layer of security beyond just your password.
+
+UPI Safety (Rule #1): Never enter your UPI PIN to receive money. A PIN is only required to send or deduct money from your account. If a "buyer" on a marketplace asks you to enter your PIN to "claim" a payment, it is a scam.
+
+Verify the Sender: Before clicking any links in emails or SMS (especially those claiming to be from "VIT Admin," "SBI," or "Placement Cell"), check the actual email address or sender ID for misspellings.
+
+Use Secure Networks: Avoid conducting bank transactions or accessing sensitive portals over Public Campus Wi-Fi. Use your mobile data or a personal hotspot for financial tasks.
+
+UPI Safety (Rule #2): Set a daily transaction limit on your UPI app and frequently check your bank SMS alerts to spot unauthorized debits immediately.
+
+Social Media Privacy: Set your profiles to "Private" and be cautious about sharing your registration number, hostel room details, or date of birth in public posts or "About" sections.
+
+App Permissions: Regularly audit your smartphone apps and revoke permissions (camera, microphone, contacts) for apps that don't strictly need them to function.
+
+Think Before You Click: Be wary of "Free Internship Certificates" or "High-Paying Part-Time Jobs" sent via WhatsApp. These are often phishing attempts to steal your personal data.
+
+Reporting Cybercrime: If you are a victim of financial fraud or online harassment, immediately report it to the National Cyber Crime Reporting Portal at [suspicious link removed] or call the National Helpline Number 1930.
